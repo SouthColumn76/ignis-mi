@@ -1,0 +1,27 @@
+---
+Language: Cpp
+BasedOnStyle: Google
+IndentWidth: 4
+ColumnLimit: 100
+AccessModifierOffset: -4
+ConstructorInitializerIndentWidth: 4
+ContinuationIndentWidth: 4
+BraceWrapping:
+  AfterClass: false
+  AfterFunction: false
+  AfterNamespace: false
+BreakBeforeBraces: Attach
+AlignConsecutiveDeclarations: false
+AlignConsecutiveAssignments: false
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  # Project headers
+  - Regex: '^"ignis/'
+    Priority: 1
+  # System / Vulkan headers
+  - Regex: '^<vulkan/'
+    Priority: 2
+  # Third-party headers
+  - Regex: '^<'
+    Priority: 3
