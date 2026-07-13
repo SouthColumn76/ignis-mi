@@ -1,3 +1,6 @@
+# Local CMake user overrides (machine-specific paths)
+CMakeUserPresets.json
+
 # Build output
 build/
 out/
