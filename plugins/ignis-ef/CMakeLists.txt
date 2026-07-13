@@ -1,3 +1,5 @@
+find_package(spdlog CONFIG REQUIRED)
+
 add_library(ignis_ef SHARED
     src/plugin_ef.cpp
 )

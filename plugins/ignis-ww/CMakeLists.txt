@@ -1,3 +1,5 @@
+find_package(spdlog CONFIG REQUIRED)
+
 add_library(ignis_ww SHARED
     src/plugin_ww.cpp
 )
