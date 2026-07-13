@@ -78,7 +78,7 @@
 
 | 분류 | 라이브러리 | 버전 | 용도 |
 |------|-----------|------|------|
-| Vulkan | Vulkan SDK | 1.3.x | Vulkan 레이어 인프라 |
+| Vulkan | Vulkan SDK | 1.4.x | Vulkan 레이어 인프라 |
 | Vulkan | Vulkan-Hpp | SDK 포함 | C++ 바인딩 |
 | Vulkan | SPIRV-Cross | 최신 | SPIR-V 디스어셈블리/리플렉션 (런타임 셰이더 교체) |
 | Vulkan | SPIRV-Tools | 최신 | SPIR-V 검증/최적화 |
@@ -262,7 +262,7 @@ Vulkan 레이어의 명시적/암묵적 구분은 매니페스트의 `type` 필�
         "name": "VK_LAYER_IGNIS_core",
         "type": "GLOBAL",
         "library_path": "./VkLayer_ignis.dll",
-        "api_version": "1.3",
+        "api_version": "1.4",
         "implementation_version": "1",
         "description": "IGNIS Modding Tool Core Layer"
     }

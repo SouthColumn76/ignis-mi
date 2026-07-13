@@ -78,7 +78,7 @@ The modding communities for both Arknights: Endfield and Wuthering Waves current
 
 | Category | Library | Version | Purpose |
 |----------|---------|---------|---------|
-| Vulkan | Vulkan SDK | 1.3.x | Vulkan layer infrastructure |
+| Vulkan | Vulkan SDK | 1.4.x | Vulkan layer infrastructure |
 | Vulkan | Vulkan-Hpp | Bundled with SDK | C++ bindings |
 | Vulkan | SPIRV-Cross | Latest | SPIR-V disassembly/reflection (runtime shader replacement) |
 | Vulkan | SPIRV-Tools | Latest | SPIR-V validation/optimization |
@@ -262,7 +262,7 @@ This approach has a smaller anti-cheat detection surface than always-on system-w
         "name": "VK_LAYER_IGNIS_core",
         "type": "GLOBAL",
         "library_path": "./VkLayer_ignis.dll",
-        "api_version": "1.3",
+        "api_version": "1.4",
         "implementation_version": "1",
         "description": "IGNIS Modding Tool Core Layer"
     }
