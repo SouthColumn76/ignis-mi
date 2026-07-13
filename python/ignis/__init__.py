@@ -1,0 +1,1 @@
+"""IGNIS Python package."""
