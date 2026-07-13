@@ -1,0 +1,22 @@
+{
+    "recommendations": [
+        // C++ / CMake
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack",
+        "ms-vscode.cmake-tools",
+
+        // Vulkan
+        "circledev.glsl-canvas",
+        "slevesque.shader",
+
+        // Python
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "charliermarsh.ruff",
+
+        // Git / code quality
+        "mhutchie.git-graph",
+        "editorconfig.editorconfig",
+        "streetsidesoftware.code-spell-checker"
+    ]
+}
