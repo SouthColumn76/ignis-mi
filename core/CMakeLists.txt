@@ -4,11 +4,11 @@ find_package(nlohmann_json CONFIG REQUIRED)
 find_package(xxHash CONFIG REQUIRED)
 find_package(spirv_cross_core CONFIG REQUIRED)
 find_package(spirv_cross_glsl CONFIG REQUIRED)
+set(PYBIND11_FINDPYTHON ON)
 find_package(pybind11 CONFIG REQUIRED)
 
 # --- ignis_core shared library ---
 add_library(ignis_core SHARED
-    src/layer.cpp
     src/shader.cpp
     src/texture.cpp
     src/hash.cpp
@@ -28,7 +28,8 @@ target_link_libraries(ignis_core
             xxHash::xxhash
             spirv-cross-core
             spirv-cross-glsl
-            pybind11::pybind11
+            pybind11::headers
+            Python::Module
 )
 
 if(IGNIS_DEVELOPER_MODE)
